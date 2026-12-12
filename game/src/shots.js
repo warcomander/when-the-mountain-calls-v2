@@ -70,8 +70,8 @@ export function shotScene(name, seed) {
       hp: 14, turns: 121, kills: 6, visited: [1, 2, 3, 4, 5] });
     state.banner = { title: 'ROPE: THE CHASM IS CROSSABLE',
       sub: 'Without the Rope this ford is a wall — gear gates danger.' };
-    log(state, 'Rope rigged across the ford. The far side is open.');
-    log(state, 'Lantern ready for the Dark Hollow (7). Cloak still missing.');
+    log(state, 'Rope rigged — the far side is open.');
+    log(state, 'Lantern ready for Dark Hollow (7).');
   } else if (name === 'return') {
     // After the quest: avalanche buried the old gates, cracks opened,
     // fresh wolves hunt the regions you already cleared.
